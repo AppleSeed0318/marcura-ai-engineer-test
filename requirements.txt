@@ -1,0 +1,10 @@
+# PDF handling
+pymupdf>=1.24.0
+requests>=2.31.0
+
+# LLM
+openai>=1.12.0
+
+# Data validation and env
+pydantic>=2.6.0
+python-dotenv>=1.0.0
